@@ -1,0 +1,58 @@
+<svg width="460" height="195" viewBox="0 0 460 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="bertan1262 GitHub Stats">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; }
+    .title { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #58a6ff; }
+    .sub { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .label { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .val { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .accent { fill: #3fb950; }
+    .ring-track { stroke: #21262d; }
+    .ring-arc { stroke: #58a6ff; }
+    .ring-num { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .ring-cap { font: 500 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; stroke: #d0d7de; }
+      .title { fill: #0969da; }
+      .sub { fill: #57606a; }
+      .label { fill: #24292f; }
+      .val { fill: #1f2328; }
+      .ring-track { stroke: #eaeef2; }
+      .ring-arc { stroke: #0969da; }
+      .ring-num { fill: #1f2328; }
+      .ring-cap { fill: #57606a; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="458" height="193" rx="10" stroke-width="1"/>
+  <text x="24" y="34" class="title">bertan1262 — GitHub Stats</text>
+  <text x="24" y="52" class="sub">Live repository &amp; contribution snapshot</text>
+
+  <g transform="translate(24, 76)">
+    <circle cx="6" cy="-4" r="4" class="accent"/>
+    <text x="18" y="0" class="label">Contributions (1Y):</text>
+    <text x="185" y="0" class="val">561</text>
+
+    <circle cx="6" cy="22" r="4" fill="#58a6ff"/>
+    <text x="18" y="26" class="label">Repositories:</text>
+    <text x="185" y="26" class="val">7</text>
+
+    <circle cx="6" cy="48" r="4" fill="#d29922"/>
+    <text x="18" y="52" class="label">Total Stars:</text>
+    <text x="185" y="52" class="val">0</text>
+
+    <circle cx="6" cy="74" r="4" fill="#a371f7"/>
+    <text x="18" y="78" class="label">Followers:</text>
+    <text x="185" y="78" class="val">3</text>
+
+    <circle cx="6" cy="100" r="4" fill="#f778ba"/>
+    <text x="18" y="104" class="label">Primary Stack:</text>
+    <text x="185" y="104" class="val">TypeScript</text>
+  </g>
+
+  <g transform="translate(368, 108)">
+    <circle class="ring-track" cx="0" cy="0" r="42" stroke-width="7" fill="none"/>
+    <circle class="ring-arc" cx="0" cy="0" r="42" stroke-width="7" fill="none" stroke-linecap="round"
+            stroke-dasharray="215 264" transform="rotate(-90)"/>
+    <text x="0" y="3" text-anchor="middle" class="ring-num">561</text>
+    <text x="0" y="19" text-anchor="middle" class="ring-cap">1Y ACTIVITY</text>
+  </g>
+</svg>
